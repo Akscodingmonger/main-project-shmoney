@@ -2,7 +2,7 @@
 ---
 ## Overview
 This project is a Streamlit-based application designed to perform comprehensive stock analysis and predictions. The app integrates multiple functionalities such as historical data visualization, news sentiment analysis, moving averages, predictions using machine learning models, and future price forecasting with the Prophet library. The app features a clean and responsive user interface enhanced with light and dark themes.
----
+--- 
 ## Key Features
 ### Stock Data Analysis
 - Fetches historical stock data using the Yahoo Finance API.
@@ -50,8 +50,8 @@ This project is a Streamlit-based application designed to perform comprehensive 
 ## Setup and Installation
 ### Clone the Repository
 ```bash
-git clone https://github.com/CS222-UIUC/main-project-shmoney/tree/main/
-cd your-project-directory
+git clone https://github.com/YOUR-USERNAME/main-project-shmoney.git
+cd main-project-shmoney
 ```
 ### Install Dependencies
 ```bash
@@ -68,7 +68,7 @@ pip install -r requirements.txt
 jupyter notebook new_model.ipynb
 streamlit run app.py
 ```
-run the jupyter notebook before you run the application, make sure you download keras_model.h5 locally
+Run the Jupyter notebook before you run the application, and make sure you download `keras_model.h5` locally.
 ---
 ## How to Use the App
 ### Steps
@@ -92,10 +92,7 @@ run the jupyter notebook before you run the application, make sure you download 
 - Add more technical indicators for stock analysis.
 - Integrate additional machine learning models.
 - Enable real-time stock updates.
-## Group Member Roles
-- Akshay: Did frontend development given his past projects on website development and integrated the front and back end together to make a clean web app
-- Aadit: Was involved in the ML development as he has prior experience in developing and training machine learning models
-- Yana & Alexia: Alexia and Yana will work on the backend as they have expertise in using frameworks such as Flask and have deployed applications using these libraries for their honors courses. Yana will also work on CI pipeline because she has experience working with unit and integration tests
 ---
 ## License
-This project is licensed under the MIT License.
+
+Licensed under the MIT License.
